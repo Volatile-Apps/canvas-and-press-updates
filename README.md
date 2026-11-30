@@ -1,5 +1,14 @@
 # Canvas & Press updates
 
+## Download
+
+**[Latest release](https://github.com/Volatile-Apps/canvas-and-press-updates/releases/latest)**:
+macOS (Apple silicon and Intel, macOS 12 or later). Windows and Linux
+downloads will be added there. The release page explains how to open the
+app the first time.
+
+## About this repository
+
 This repository publishes updates for copies of Canvas & Press downloaded
 directly (not from an app store).
 
