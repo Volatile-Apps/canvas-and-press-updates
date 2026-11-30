@@ -3,9 +3,12 @@
 ## Download
 
 **[Latest release](https://github.com/Volatile-Apps/canvas-and-press-updates/releases/latest)**:
-macOS (Apple silicon and Intel, macOS 12 or later). Windows and Linux
-downloads will be added there. The release page explains how to open the
-app the first time.
+macOS (12 or later, Apple silicon and Intel), Windows (10 or 11, 64-bit)
+and Linux (64-bit, GTK 3). The release page explains how to open the app
+the first time.
+
+Windows and Linux builds are made by the *Build installers* workflow here
+(started by hand; see the app's `docs/RELEASING.md`).
 
 ## About this repository
 
